@@ -1,2 +1,2 @@
 # history-belarus-quiz-bot
-проект 
+имя бота (@bel_history_quiz_bot), команда запуска, токен в config.py заменён на заглушку ради безопасности.
